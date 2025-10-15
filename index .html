@@ -4,7 +4,6 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 	<link rel="stylesheet" href="./styles.css">
 
 	<link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,17 +16,18 @@
 </head>
 
 <body>
-	<h1>Bem Vindo Ao Formulário</h1>
+	<div class="container">
+	<h1>Bem Vindo Ao Formulário Musical</h1>
 	<form>
 		<fieldset>
 			<legend>Identificação pessoal</legend>
 			<p>Não se preocupe, venderemos seus dados.</p>
 
 			<label for="person-name">Nome completo</label>
-			<input type="text" id="person-name" placeholder="Enzo" required>
+			<input type="text" id="person-name" placeholder="seu nome" required>
 
 			<label for="person-email">Endereço de e-mail</label>
-			<input type="email" id="person-email" placeholder="e@mail.com" required>
+			<input type="email" id="person-email" placeholder="nome@mail.com" required>
 
 			<label for="person-phone">Telefone</label>
 			<input type="text" id="person-phone" placeholder="(41) 99999-9999" required>
@@ -36,10 +36,10 @@
 			<input type="date" id="person-birthdate" required>
 			</fieldset>
 			<fieldset>
-			<legend>Estilos Musicais favoritos</legend>
+
+			<legend>Marque seus estilos musicais favoritos:</legend>
 			<label for="rock">
 				Rock
-
 			</label>
 			<input type="checkbox" id="rock" name="musicalStyle" value="Rock" required>
 			
@@ -54,24 +54,41 @@
 				</label>
 			<input type="checkbox" id="pop" name="musicalStyle" value="Pop">	
 			</fieldset>
+
 			<fieldset>
+			<legend>Estilos os seus 3 álbuns favoritos:</legend>
+			<input type="checkbox" id="BackinBlack" name="albunsFavoritos" value="Back in Black" required>
 			<label for="BackinBlack">
 					Back in Black
 					</label>
-					<input type="checkbox" id="BackinBlack" name="albunsFavoritos" value="Back in Black" required>
-
 				<br>
 
+				<input type="checkbox" id="TheDarkSideoftheMoon" name="albunsFavoritos" value="The Dark Side of the Moon">
 				<label for="TheDarkSideoftheMoon">
 					The Dark Side of the Moon
 				</label>
-				<input type="checkbox" id="TheDarkSideoftheMoon" name="albunsFavoritos" value="The Dark Side of the Moon">
 				<br>
+
+				<input type="checkbox" id="Rumours" name="albunsFavoritos" value="Rumours">
 				<label for="Rumours">
 					Rumours
 					</label>
-					<input type="checkbox" id="Rumours" name="albunsFavoritos" value="Rumours">
 					<br>
+
+				<input type="checkbox" id="Lush" name="albunsFavoritos" value="Lush">
+				<label for="Lush">
+					Lush
+				</label>
+				<br>
+
+				<input type="checkbox" id="1989" name="albunsFavoritos" value="1989">
+				<label for="1989">
+					1989
+				</label>
+				<br>
+				<hr>
+
+				<legend>Escolha quem para você é o melhor cantor(a) da história:</legend>
 				<label for="artistas">Artista</label>
 				<select name="artistas" id =artistas required="required" multiple>
 				<optgroup label="Rock">
@@ -106,8 +123,11 @@
 	</form>
 
 	<script src="./script.js"></script>
+
+	</div>
+
 	<footer>
-	<p>Régulo Gabriel Nicole</p>
+	<p>Feito por: Gabriel, Nicole e Régulo</p>
 </footer>
 </body>
 
