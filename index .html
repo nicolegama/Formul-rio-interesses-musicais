@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<link rel="stylesheet" href="./styles.css">
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+		rel="stylesheet">
+
+	<title>Formulário incrivelmente musical</title>
+</head>
+
+<body>
+	<h1>Bem Vindo Ao Formulário</h1>
+	<form>
+		<fieldset>
+			<legend>Identificação pessoal</legend>
+			<p>Não se preocupe, venderemos seus dados.</p>
+
+			<label for="person-name">Nome completo</label>
+			<input type="text" id="person-name" placeholder="Enzo" required>
+
+			<label for="person-email">Endereço de e-mail</label>
+			<input type="email" id="person-email" placeholder="e@mail.com" required>
+
+			<label for="person-phone">Telefone</label>
+			<input type="text" id="person-phone" placeholder="(41) 99999-9999" required>
+
+			<label for="person-birthdate">Data de nascimento</label>
+			<input type="date" id="person-birthdate" required>
+			</fieldset>
+			<fieldset>
+			<legend>Estilos Musicais favoritos</legend>
+			<label for="rock">
+				Rock
+
+			</label>
+			<input type="checkbox" id="rock" name="musicalStyle" value="Rock" required>
+			
+
+			<label for="jazz">
+				Jazz
+			</label>
+			<input type="checkbox" id="jazz" name="musicalStyle" value="Jazz">
+
+			<label for="pop">
+				Pop
+				</label>
+			<input type="checkbox" id="pop" name="musicalStyle" value="Pop">	
+			</fieldset>
+			<fieldset>
+			<label for="BackinBlack">
+					Back in Black
+					</label>
+					<input type="checkbox" id="BackinBlack" name="albunsFavoritos" value="Back in Black" required>
+
+				<br>
+
+				<label for="TheDarkSideoftheMoon">
+					The Dark Side of the Moon
+				</label>
+				<input type="checkbox" id="TheDarkSideoftheMoon" name="albunsFavoritos" value="The Dark Side of the Moon">
+				<br>
+				<label for="Rumours">
+					Rumours
+					</label>
+					<input type="checkbox" id="Rumours" name="albunsFavoritos" value="Rumours">
+					<br>
+				<label for="artistas">Artista</label>
+				<select name="artistas" id =artistas required="required" multiple>
+				<optgroup label="Rock">
+					<option value="Pink Floyd">Pink Floyd</option>
+					<option value="Pearl Jam">Pearl Jam</option>
+					<option value="Nirvana">Pearl Jam</option>
+				</optgroup>
+				<optgroup label="Jazz">
+					<option value="Pink Floyd">Pink Floyd</option>
+					<option value="Pearl Jam">Pearl Jam</option>
+					<option value="Nirvana">Pearl Jam</option>
+				</optgroup>
+				<optgroup label="Pop">
+					<option value="Pink Floyd">Pink Floyd</option>
+					<option value="Pearl Jam">Pearl Jam</option>
+					<option value="Nirvana">Pearl Jam</option>
+				</optgroup>
+				</select>
+				<br>
+				<label for="cantor">Cantor Favorito</label>
+				<select name="Cantor" id="cantor">
+					<option value="Pink Floyd">Pink Floyd</option>
+					<option value="Pearl Jam">Pearl Jam</option>
+					<option value="Nirvana">Pearl Jam</option>
+				</select>
+		
+				</fieldset>
+		<div class="form-ctrl">
+			<button type="reset">Redefinir</button>
+			<button type="submit">Enviar</button>
+		</div>
+	</form>
+
+	<script src="./script.js"></script>
+	<footer>
+	<p>Régulo Gabriel Nicole</p>
+</footer>
+</body>
+
+</html>
