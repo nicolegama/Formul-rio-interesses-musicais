@@ -24,7 +24,7 @@
 			<p>Não se preocupe, venderemos seus dados.</p>
 
 			<label for="person-name">Nome completo</label>
-			<input type="text" id="person-name" placeholder="seu nome" required>
+			<input type="text" id="person-name" placeholder="seu nome" required autofocus>
 
 			<label for="person-email">Endereço de e-mail</label>
 			<input type="email" id="person-email" placeholder="nome@mail.com" required>
@@ -55,67 +55,158 @@
 			<input type="checkbox" id="pop" name="musicalStyle" value="Pop">	
 			</fieldset>
 
+
 			<fieldset>
-			<legend>Estilos os seus 3 álbuns favoritos:</legend>
-			<input type="checkbox" id="BackinBlack" name="albunsFavoritos" value="Back in Black" required>
-			<label for="BackinBlack">
-					Back in Black
-					</label>
-				<br>
-
-				<input type="checkbox" id="TheDarkSideoftheMoon" name="albunsFavoritos" value="The Dark Side of the Moon">
-				<label for="TheDarkSideoftheMoon">
-					The Dark Side of the Moon
-				</label>
-				<br>
-
-				<input type="checkbox" id="Rumours" name="albunsFavoritos" value="Rumours">
-				<label for="Rumours">
-					Rumours
-					</label>
-					<br>
-
-				<input type="checkbox" id="Lush" name="albunsFavoritos" value="Lush">
-				<label for="Lush">
-					Lush
-				</label>
-				<br>
-
-				<input type="checkbox" id="1989" name="albunsFavoritos" value="1989">
-				<label for="1989">
-					1989
-				</label>
-				<br>
-				<hr>
-
-				<legend>Escolha quem para você é o melhor cantor(a) da história:</legend>
-				<label for="artistas">Artista</label>
-				<select name="artistas" id =artistas required="required" multiple>
+			<legend>Artistas relacionados aos seus gêneros favoritos:</legend>
+			<label for="artistas">Artista</label>
+				<select name="artistas" id ="artistas" required="required" multiple>
 				<optgroup label="Rock">
 					<option value="Pink Floyd">Pink Floyd</option>
 					<option value="Pearl Jam">Pearl Jam</option>
-					<option value="Nirvana">Pearl Jam</option>
+					<option value="Nirvana">Nirvana</option>
+					<option value="Linkin Park">Linkin Park</option>
+					<option value="SOAD">System of a down</option>
+					<option value="Guns n Roses">Guns n Roses</option>
+					<option value="Korn">Korn</option>
 				</optgroup>
 				<optgroup label="Jazz">
-					<option value="Pink Floyd">Pink Floyd</option>
-					<option value="Pearl Jam">Pearl Jam</option>
-					<option value="Nirvana">Pearl Jam</option>
+					<option value="Nina Simone">Nina Simone</option>
+					<option value="Ella Fitzgerald">Ella Fitzgerald</option>
+					<option value="Billie Holiday">Billie Holiday</option>
+					<option value="Frank Sinatra">Frank Sinatra</option>
+					<option value="Louis Armstrong">Louis Armstrong</option>
+					<option value="Tony Bennet">Tony Bennet</option>
 				</optgroup>
 				<optgroup label="Pop">
-					<option value="Pink Floyd">Pink Floyd</option>
-					<option value="Pearl Jam">Pearl Jam</option>
-					<option value="Nirvana">Pearl Jam</option>
+					<option value="Taylor Swift">Taylor Swift</option>
+					<option value="Madonna">Madonna</option>
+					<option value="Justin Bieber">Justin Bieber</option>
+					<option value="Rihanna">Rihanna</option>
+					<option value="Sabrina Carpenter">Sabrina Carpenter</option>
+					<option value="Charlie XCX">Charlie XCX</option>
 				</optgroup>
 				</select>
+			</fieldset>
+			<br>
+			
+
+			<fieldset>
+			<legend>Escolha os seus 3 álbuns favoritos:</legend>
+			<input type="checkbox" id="BackinBlack" name="albunsFavoritos" value="Back in Black" required>
+					<label for="BackinBlack">Back in Black – AC/DC</label>
+					<br>
+
+					<input type="checkbox" id="TheDarkSideoftheMoon" name="albunsFavoritos" value="The Dark Side of the Moon">
+					<label for="TheDarkSideoftheMoon">The Dark Side of the Moon – Pink Floyd</label>
+					<br>
+
+					<input type="checkbox" id="Rumours" name="albunsFavoritos" value="Rumours">
+					<label for="Rumours">Rumours – Fleetwood Mac</label>
+					<br>
+
+					<input type="checkbox" id="AbbeyRoad" name="albunsFavoritos" value="Abbey Road">
+					<label for="AbbeyRoad">Abbey Road – The Beatles</label>
+					<br>
+
+					<input type="checkbox" id="Thriller" name="albunsFavoritos" value="Thriller">
+					<label for="Thriller">Thriller – Michael Jackson</label>
+					<br>
+
+					<input type="checkbox" id="Nevermind" name="albunsFavoritos" value="Nevermind">
+					<label for="Nevermind">Nevermind – Nirvana</label>
+					<br>
+
+					<input type="checkbox" id="HotelCalifornia" name="albunsFavoritos" value="Hotel California">
+					<label for="HotelCalifornia">Hotel California – Eagles</label>
+					<br>
+
+					<input type="checkbox" id="BornToRun" name="albunsFavoritos" value="Born to Run">
+					<label for="BornToRun">Born to Run – Bruce Springsteen</label>
+					<br>
+
+					<input type="checkbox" id="OKComputer" name="albunsFavoritos" value="OK Computer">
+					<label for="OKComputer">OK Computer – Radiohead</label>
+					<br>
+
+					<input type="checkbox" id="1989" name="albunsFavoritos" value="1989">
+					<label for="1989">1989 – Taylor Swift</label>
+					<br>
+
+					<input type="checkbox" id="Lemonade" name="albunsFavoritos" value="Lemonade">
+					<label for="Lemonade">Lemonade – Beyoncé</label>
+					<br>
+
+					<input type="checkbox" id="BackToBlack" name="albunsFavoritos" value="Back to Black">
+					<label for="BackToBlack">Back to Black – Amy Winehouse</label>
+					<br>
+
+					<input type="checkbox" id="RandomAccessMemories" name="albunsFavoritos" value="Random Access Memories">
+					<label for="RandomAccessMemories">Random Access Memories – Daft Punk</label>
+					<br>
+
+					<input type="checkbox" id="Lush" name="albunsFavoritos" value="Lush">
+					<label for="Lush">Lush – Mitski</label>
 				<br>
-				<label for="cantor">Cantor Favorito</label>
-				<select name="Cantor" id="cantor">
-					<option value="Pink Floyd">Pink Floyd</option>
-					<option value="Pearl Jam">Pearl Jam</option>
-					<option value="Nirvana">Pearl Jam</option>
-				</select>
-		
 				</fieldset>
+
+			<fieldset>
+			<legend>Escolha quem para você é o melhor cantor(a) da história:</legend>
+			<br>
+			<label for="cantor">Cantor(a) Favorito(a)</label>
+			<select name="Cantor" id="cantor" required>
+				<option value="" disabled selected>Selecione uma opção</option>
+
+				<optgroup label="Rock">
+				<option value="Freddie Mercury">Freddie Mercury</option>
+				<option value="Robert Plant">Robert Plant</option>
+				<option value="Mick Jagger">Mick Jagger</option>
+				<option value="Bono Vox">Bono Vox</option>
+				<option value="Axl Rose">Axl Rose</option>
+				</optgroup>
+
+				<optgroup label="Pop">
+				<option value="Michael Jackson">Michael Jackson</option>
+				<option value="Madonna">Madonna</option>
+				<option value="Whitney Houston">Whitney Houston</option>
+				<option value="Elton John">Elton John</option>
+				<option value="Lady Gaga">Lady Gaga</option>
+				<option value="Taylor Swift">Taylor Swift</option>
+				</optgroup>
+
+				<optgroup label="Soul / R&B">
+				<option value="Stevie Wonder">Stevie Wonder</option>
+				<option value="Aretha Franklin">Aretha Franklin</option>
+				<option value="Prince">Prince</option>
+				<option value="Beyoncé">Beyoncé</option>
+				<option value="Marvin Gaye">Marvin Gaye</option>
+				</optgroup>
+
+				<optgroup label="MPB / Brasil">
+				<option value="Elis Regina">Elis Regina</option>
+				<option value="Milton Nascimento">Milton Nascimento</option>
+				<option value="Gal Costa">Gal Costa</option>
+				<option value="Caetano Veloso">Caetano Veloso</option>
+				<option value="Chico Buarque">Chico Buarque</option>
+				</optgroup>
+
+				<optgroup label="Jazz / Blues">
+				<option value="Frank Sinatra">Frank Sinatra</option>
+				<option value="Ella Fitzgerald">Ella Fitzgerald</option>
+				<option value="Louis Armstrong">Louis Armstrong</option>
+				<option value="Amy Winehouse">Amy Winehouse</option>
+				<option value="Etta James">Etta James</option>
+				</optgroup>
+
+				<optgroup label="Outros ícones">
+				<option value="Adele">Adele</option>
+				<option value="Ed Sheeran">Ed Sheeran</option>
+				<option value="Bob Dylan">Bob Dylan</option>
+				<option value="David Bowie">David Bowie</option>
+				<option value="Celine Dion">Celine Dion</option>
+				</optgroup>
+			</select>
+			</fieldset>
+				
 		<div class="form-ctrl">
 			<button type="reset">Redefinir</button>
 			<button type="submit">Enviar</button>

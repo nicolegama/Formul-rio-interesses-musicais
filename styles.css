@@ -31,7 +31,9 @@ body {
   
 }
 
-
+h1{
+  color: #3b0372;
+}
 h1,
 h2,
 h3,
@@ -42,10 +44,6 @@ h6 {
   font-weight: 700;
   font-style: normal;
   margin-bottom: 16px;
-}
-
-h1, legend{
-  color: #3b0372;
 }
 
 input[type="checkbox"] {
@@ -81,6 +79,7 @@ fieldset {
   }
 
   legend {
+    color: #3b0372;
     font-family: 'Crimson Text', Arial, Helvetica, sans-serif;
     font-weight: 700;
     font-style: normal;
@@ -88,6 +87,51 @@ fieldset {
   }
 }
 
+label[for="artistas"]{
+  display: inline-block;
+  margin: 8px 0 6px;
+  font-weight: 600;
+}
+
+#artistas {
+  width: 100%;
+  min-height: 132px;
+  padding: 8px 10px;
+  border: 2px solid lightgray;
+  border-radius: 8px;
+  background: #fff;
+  font: 16px 'Inter', system-ui, sans-serif;
+  outline: none;
+  transition: border-color 120ms ease, box-shadow 120ms ease;
+}
+
+#artistas:hover{
+  border-color: #3b0372;
+}
+
+#artistas:focus,
+#artistas:focus-visible,
+#artistas:active {
+  border-color: #3b0372;
+  box-shadow: 0 0 0 3px rgba(59, 3, 114, 0.15); /* opcional, só pra realçar */
+}
+
+label[for="cantor"]{
+  display: inline-block;
+  margin: 8px 0 6px;
+  font-weight: 600;
+}
+#cantor{
+  width: 100%;
+  min-height: 90px;
+  padding: 8px 10px;
+  border: 2px solid lightgray;
+  border-radius: 8px;
+  background: #fff;
+  font: 16px 'Inter', system-ui, sans-serif;
+  outline: none;
+  transition: border-color 120ms ease, box-shadow 120ms ease;
+}
 label:has(+ :is(input, select):is([required], [aria-required='true']))::after {
   content: ' *';
   color: lightcoral;
@@ -131,13 +175,13 @@ button {
   min-width: 200px;
   padding: 8px 14px;
   background: #eff6ff;
-  border: 2px solid #377cfb;
+  border: 2px solid #500d8f;
   border-radius: 8px;
 
   font-family: inherit;
   font-size: 16px;
   font-weight: 700;
-  color: #377cfb;
+  color: #4d0e6d;
 
   cursor: pointer;
 
